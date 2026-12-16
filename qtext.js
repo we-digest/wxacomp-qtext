@@ -13,6 +13,10 @@ Component({
       type: String,
       value: 'https://unpkg.com/qqface@0.1.2/img/',
     },
+    userSelect: {
+      type: Boolean,
+      value: false,
+    },
   },
   data: {
     segments: [],

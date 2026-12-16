@@ -9,10 +9,10 @@
   <block wx:for-items="{{segments}}" wx:key="index">
     <!-- 这里在表情图标左右插入text空格 是为了添加下划线时能被覆盖到 -->
     <block wx:if="{{item.type === 'qqface'}}">
-      <text>{{' '}}</text>
+      <text user-select="{{userSelect}}">{{' '}}</text>
       <image class="image" src="{{m1.getQQfaceUrl(item, qqfaceUrl)}}"></image>
-      <text>{{' '}}</text>
+      <text user-select="{{userSelect}}">{{' '}}</text>
     </block>
-    <text wx:elif="{{item.type === 'text'}}" class="text">{{item.text}}</text>
+    <text wx:elif="{{item.type === 'text'}}" class="text" user-select="{{userSelect}}">{{item.text}}</text>
   </block>
 </view>
